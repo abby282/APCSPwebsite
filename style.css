@@ -217,3 +217,60 @@ img {
   font-weight: 600;
   box-shadow: 0 -4px 12px rgba(0,0,0,0.08); /* soft shadow */
 }
+
+/* DARK MODE */
+body.dark-mode {
+    background-color: #202936 !important;
+    color: white !important;
+}
+
+body.dark-mode .shop-section {
+    background-color: #202936 !important;
+}
+
+body.dark-mode .shop-card,
+body.dark-mode .project-box,
+body.dark-mode .cute-nav-box {
+    background-color: #303d4d !important;
+    color: white !important;
+    border-color: #526174 !important;
+}
+
+body.dark-mode .project-placeholder {
+    background-color: #40566b !important;
+    color: white !important;
+}
+
+body.dark-mode .cute-footer {
+    background-color: #344c60 !important;
+    color: white !important;
+}
+
+body.dark-mode .homepage-title {
+    background-color: #344c60 !important;
+    color: white !important;
+}
+
+body.dark-mode .tester {
+    background-color: #344c60 !important;
+    color: white !important;
+}
+
+body.dark-mode p,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: white;
+}
+
+/* DARK MODE BUTTON */
+#themeToggle {
+    margin: 8px 15px;
+    padding: 7px 12px;
+    border: 1px solid #80E6FF;
+    border-radius: 10px;
+    background-color: #80E6FF;
+    color: #333;
+    font-weight: 600;
+    cursor: pointer;
+}
