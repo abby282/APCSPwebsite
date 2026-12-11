@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +10,7 @@
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/x-icon" href="https://codehs.com/uploads/f00721c2f51e5535b19a731cf30e90b4">
+  <link rel="icon" type="image/x-icon" href="https://codehs.com/uploads/f00721c2f51e5535b19a731cf30e90b4">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
 
@@ -26,6 +27,8 @@
       margin-bottom: 40px;
       text-align: center;
       border: 1px solid #e8e8e8;
+      scroll-margin-top: 80px;
+      max-width: 100%;
     }
 
     .project-placeholder {
@@ -42,13 +45,17 @@
     }
 
     .project-nav {
-      text-align: center;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
       margin-bottom: 30px;
       font-family: 'Fredoka';
+      padding: 15px;
     }
 
     .project-nav a {
-      margin: 0 10px;
+      margin: 0;
       font-size: 18px;
       color: #80E6FF;
       font-weight: 600;
@@ -58,8 +65,40 @@
     .project-nav a:hover {
       color: #5FD3F3;
     }
-  </style>
 
+    .video-iframe {
+      width: 100%;
+      max-width: 100%;
+      height: 500px;
+      border: none;
+    }
+
+    /* Mobile adjustments */
+    @media screen and (max-width: 767px) {
+      .project-box {
+        padding: 15px;
+        margin-bottom: 25px;
+      }
+
+      .project-placeholder {
+        height: 140px;
+        font-size: 18px;
+      }
+
+      .project-nav {
+        gap: 8px;
+        width: 95%;
+      }
+
+      .project-nav a {
+        font-size: 15px;
+      }
+
+      .video-iframe {
+        height: 350px;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -69,7 +108,8 @@
   <div class="container-fluid">
 
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#myNavbar">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#myNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
@@ -83,6 +123,9 @@
         <li><a href="bio.html">Bio</a></li>
         <li><a href="about.html">About</a></li>
         <li class="active"><a href="project.html">Projects</a></li>
+        <li>
+          <button id="themeToggle" type="button">🌙 Dark Mode</button>
+        </li>
       </ul>
     </div>
 
@@ -110,47 +153,47 @@
   <div class="container">
 
     <div id="project1" class="project-box">
-    <iframe 
+      <iframe
         width="100%"
         height="500"
         src="https://codehs.com/sandbox/apricotzebra1422/new-sandbox-program-1/embed/?display_mode=default&show_file_tree=False"
         frameborder="0"
         allowfullscreen
         class="video-iframe">
-    </iframe>
+      </iframe>
 
-    <h3>Project 1</h3>
-    <p>This is where the description for Project 1 will go.</p>
-</div>
+      <h3>Project 1</h3>
+      <p>This is where the description for Project 1 will go.</p>
+    </div>
 
-     <!-- PROJECT 2 -->
-   <div id="project2" class="project-box">
-  <iframe 
-    width="100%" 
-    height="500" 
-    src="https://codehs.com/sandbox/apricotzebra1422/new-sandbox-program-4/embed/?display_mode=default" 
-    frameborder="0" 
-    allowfullscreen 
-    class="video-iframe">
-  </iframe>
-  <h3>Project 2</h3>
-  <p>This is where the description for Project 2 will go.</p>
-</div>
+    <!-- PROJECT 2 -->
+    <div id="project2" class="project-box">
+      <iframe
+        width="100%"
+        height="500"
+        src="https://codehs.com/sandbox/apricotzebra1422/new-sandbox-program-4/embed/?display_mode=default"
+        frameborder="0"
+        allowfullscreen
+        class="video-iframe">
+      </iframe>
+      <h3>Project 2</h3>
+      <p>This is where the description for Project 2 will go.</p>
+    </div>
 
     <!-- PROJECT 3 -->
     <div id="project3" class="project-box">
-    <iframe 
+      <iframe
         width="100%"
         height="500"
         src="https://codehs.com/sandbox/apricotzebra1422/new-sandbox-program-6/embed/?display_mode=default&show_file_tree=False"
         frameborder="0"
         allowfullscreen
         class="video-iframe">
-    </iframe>
+      </iframe>
 
-    <h3>Project 3</h3>
-    <p>This is where the description for Project 3 will go.</p>
-</div>
+      <h3>Project 3</h3>
+      <p>This is where the description for Project 3 will go.</p>
+    </div>
 
     <!-- PROJECT 4 -->
     <div id="project4" class="project-box">
@@ -170,27 +213,48 @@
 </div>
 
 <footer class="cute-footer">
-  <p> 2026 Abby's Website</p>
+  <p>2026 Abby's Website</p>
 
   <p>
-    <a href="mailto:abigail.abh@lvjusd.org" class="footer-link">Email</a> • 
+    <a href="mailto:abigail.abh@lvjusd.org" class="footer-link">Email</a> •
     <a href="https://www.granadahigh.com/" class="footer-link">Granada High School</a>
   </p>
 </footer>
 
+<!-- DARK MODE FEATURE -->
+<script>
+  const themeButton = document.getElementById("themeToggle");
 
+  if (localStorage.getItem("websiteTheme") === "dark") {
+    document.body.classList.add("dark-mode");
+    themeButton.textContent = "☀️ Light Mode";
+  }
+
+  themeButton.addEventListener("click", function() {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+      localStorage.setItem("websiteTheme", "dark");
+      themeButton.textContent = "☀️ Light Mode";
+    } else {
+      localStorage.setItem("websiteTheme", "light");
+      themeButton.textContent = "🌙 Dark Mode";
+    }
+  });
+</script>
+
+<!-- EXISTING TAB TITLE FEATURE -->
 <script>
   const originalTitle = document.title;
 
   window.addEventListener('blur', () => {
-    // What the tab says when they click away
-    document.title = '👋 Come back soon!'; 
+    document.title = '👋 Come back soon!';
   });
 
   window.addEventListener('focus', () => {
-    // Restores your original title when they return
-    document.title = originalTitle; 
+    document.title = originalTitle;
   });
 </script>
+
 </body>
 </html>
